@@ -1,0 +1,138 @@
+header{
+    padding-top: 11px;
+    padding-bottom: 11px; 
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+header ul{
+     display: flex;
+     list-style: none;
+     gap: 16px;
+    }
+div img{
+      padding-top: 15px;
+
+}
+li a{
+     text-decoration: none;
+     color: black;
+
+}
+li>a:hover{
+    color:#4CAF4F ;
+}
+ul button{
+     background-color: #4CAF4F;
+     border: 1px solid #4CAF4F;
+     color: white;
+     padding-top:9px ;
+     padding-bottom: 9px;
+     padding-left: 22px;
+     padding-right:22px;
+     border-radius: 5px;
+    }
+ul>button:hover{
+      background-color:black;
+      color: #4CAF4F;
+}    
+.container{
+       padding-top:66px ;
+       padding-bottom:66px ;
+       padding-right:  100px ;
+       padding-left: 100px;
+       display: flex;
+       justify-content: space-between;
+       
+       gap: 72;
+       background-color: #F5F7FA;
+    }
+
+
+nav img{
+      width: 272px;
+      height: 283px;
+      
+    }    
+ .container2{
+      
+     
+      padding-right:100px ;
+      padding-left: 100px;
+      gap: 11px;
+      
+    }
+.imgfolder{
+       display: flex;
+       justify-content:space-between ;
+}
+.container3{
+    
+      gap: 11px;
+    }
+ .item1{
+     
+     
+     padding-left: 100px;
+     padding-right: 100px;
+     display: flex;
+     justify-content: space-between;
+    }
+ .container4{
+       
+       
+       padding-right:100px ;
+       padding-left:100px ;
+       display: flex;
+       justify-content: space-between;
+    } 
+.container4 img{
+     width:307px ;
+     height:301px ;
+}      
+#item{
+    
+    gap: 22px;
+}
+.container5{
+      
+    
+      gap: 11px;
+    }
+.img3{
+     width:256px ;
+     height:255px ;
+     display: flex;
+     justify-content:space-between ;
+     padding-left: 100px;
+     padding-right:100px ;
+     gap: 40px;
+    }
+.container6{
+      
+}
+.footer{
+     
+     padding-bottom:44px ;
+     padding-top:44px ;
+    padding-left: 114px;
+     padding-right:114px ;
+    background-color:#263238 ;
+    color: white;
+    gap: 87px;    
+    display: flex;
+}
+.footer a{
+     list-style: none;
+     color: white;
+     text-decoration: none;
+     gap: 10px;
+    }
+#detail>a:hover{
+    color: #4CAF4F; 
+}    
+.footer img{
+     width: 40px;
+
+}
